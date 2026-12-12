@@ -1,0 +1,81 @@
+{
+  "tradition": "christian",
+  "regions": ["IN", "GB", "US", "CA", "global"],
+  "feed": [
+    {
+      "id": "christian-psalm-23",
+      "kind": "verse",
+      "genre": "comfort",
+      "translations": {
+        "en": {"title": "The Lord is my shepherd", "text": "The LORD is my shepherd; I shall not want. He maketh me to lie down in green pastures: he leadeth me beside the still waters. He restoreth my soul: he leadeth me in the paths of righteousness for his name's sake. Yea, though I walk through the valley of the shadow of death, I will fear no evil: for thou art with me; thy rod and thy staff they comfort me.", "source": "Psalm 23:1-4 (King James Version)"},
+        "hi": {"title": "प्रभु मेरा चरवाहा है", "text": "प्रभु मेरा चरवाहा है; मुझे किसी चीज़ की कमी न होगी। वह मुझे हरी-भरी चरागाहों में बिठाता है और शांत जल के पास ले चलता है। वह मेरे मन को नया कर देता है और अपने नाम के लिए मुझे धर्म के मार्ग पर ले चलता है। चाहे मैं मृत्यु की छाया वाली घाटी से भी गुज़रूँ, मैं किसी बुराई से नहीं डरूँगा, क्योंकि तू मेरे साथ है; तेरी लाठी और तेरा डंडा मुझे शांति देते हैं।", "source": "भजन संहिता 23:1-4 (सरल अर्थ)"}
+      }
+    },
+    {
+      "id": "christian-matthew-11-28",
+      "kind": "verse",
+      "genre": "comfort",
+      "translations": {
+        "en": {"title": "Come and rest", "text": "Come unto me, all ye that labour and are heavy laden, and I will give you rest.", "source": "Matthew 11:28 (King James Version)"},
+        "hi": {"title": "आओ और विश्राम पाओ", "text": "हे सब थके हुए और बोझ से दबे लोगो, मेरे पास आओ; मैं तुम्हें विश्राम दूँगा।", "source": "मत्ती 11:28 (सरल अर्थ)"}
+      }
+    },
+    {
+      "id": "christian-isaiah-46-4",
+      "kind": "verse",
+      "genre": "devotion",
+      "translations": {
+        "en": {"title": "Even to your old age", "text": "And even to your old age I am he; and even to hoar hairs will I carry you: I have made, and I will bear; even I will carry, and will deliver you.", "source": "Isaiah 46:4 (King James Version)"},
+        "hi": {"title": "बुढ़ापे तक भी", "text": "तुम्हारे बुढ़ापे तक भी मैं वही रहूँगा; बाल सफ़ेद होने तक भी मैं तुम्हें उठाए रहूँगा। मैंने तुम्हें बनाया है, मैं ही तुम्हें सँभालूँगा; मैं तुम्हें उठाऊँगा और बचाऊँगा।", "source": "यशायाह 46:4 (सरल अर्थ)"}
+      }
+    },
+    {
+      "id": "christian-story-prodigal-son",
+      "kind": "story",
+      "genre": "family",
+      "translations": {
+        "en": {"title": "The son who came home", "text": "A young man asked his father for his share of the family wealth and went to a far country. He wasted it all and ended up feeding pigs, so hungry that he wished he could eat their food. He decided to go home and ask to be just a servant. But while he was still far away, his father saw him, ran to him, hugged him and kissed him. The father called for a feast, saying, 'My son was lost, and is found.' God's love, like a parent's, always welcomes us back.", "source": "Parable from Luke 15 (retold)"},
+        "hi": {"title": "घर लौटा बेटा", "text": "एक युवक ने पिता से अपना हिस्सा माँगा और दूर देश चला गया। उसने सब उड़ा दिया और सूअर चराने लगा, इतना भूखा कि उनका भोजन खाने को तरसता था। उसने घर लौटकर केवल नौकर बनने की विनती करने का निश्चय किया। पर जब वह दूर ही था, पिता ने उसे देखा, दौड़कर गले लगाया और चूमा। पिता ने भोज रखवाया और कहा, 'मेरा बेटा खो गया था, अब मिल गया है।' ईश्वर का प्रेम माता-पिता के प्रेम की तरह सदा हमें वापस अपनाता है।", "source": "लूका 15 का दृष्टांत (पुनःकथन)"}
+      }
+    },
+    {
+      "id": "christian-story-good-samaritan",
+      "kind": "story",
+      "genre": "wisdom",
+      "translations": {
+        "en": {"title": "The Good Samaritan", "text": "Someone asked Jesus, 'Who is my neighbour?' Jesus told a story. A man was robbed, beaten and left by the road. A priest passed by on the other side. A temple helper also passed by. Then a Samaritan, a man from a group the injured man's people did not like, stopped. He cleaned the man's wounds, took him to an inn and paid for his care. Jesus asked who had been the true neighbour. The answer: the one who showed mercy. 'Go and do the same,' said Jesus.", "source": "Parable from Luke 10 (retold)"},
+        "hi": {"title": "दयालु सामरी", "text": "किसी ने यीशु से पूछा, 'मेरा पड़ोसी कौन है?' यीशु ने एक कहानी सुनाई। एक आदमी को लूटकर, पीटकर सड़क किनारे छोड़ दिया गया। एक पुजारी दूसरी ओर से निकल गया। मंदिर का एक सेवक भी निकल गया। फिर एक सामरी, जिसके लोगों से घायल व्यक्ति की क़ौम दूरी रखती थी, रुका। उसने घाव साफ़ किए, उसे सराय ले गया और इलाज का ख़र्च दिया। यीशु ने पूछा, सच्चा पड़ोसी कौन था? उत्तर: जिसने दया दिखाई। यीशु ने कहा, 'जाओ, तुम भी ऐसा ही करो।'", "source": "लूका 10 का दृष्टांत (पुनःकथन)"}
+      }
+    }
+  ],
+  "books": [
+    {
+      "id": "christian-parables-of-jesus",
+      "cover": "🕊️",
+      "translations": {
+        "en": {"title": "Parables of Jesus", "description": "Short stories Jesus told to teach about God's love and kingdom."},
+        "hi": {"title": "यीशु के दृष्टांत", "description": "ईश्वर के प्रेम के बारे में यीशु द्वारा सुनाई गई छोटी कहानियाँ।"}
+      },
+      "chapters": [
+        {
+          "translations": {
+            "en": {"title": "The lost sheep", "text": "A shepherd had one hundred sheep. One evening he counted them and found only ninety-nine. He left the ninety-nine safe and went out searching in the hills until he found the one that was lost. He carried it home on his shoulders, full of joy, and called his friends to celebrate. Jesus said that heaven rejoices in the same way over one person who returns to God. To God, no one is ever unimportant."},
+            "hi": {"title": "खोई हुई भेड़", "text": "एक चरवाहे के पास सौ भेड़ें थीं। एक शाम गिनने पर केवल निन्यानवे मिलीं। उसने निन्यानवे को सुरक्षित छोड़ा और पहाड़ियों में खोजता रहा जब तक खोई भेड़ नहीं मिल गई। वह उसे कंधों पर उठाकर ख़ुशी से घर लाया और मित्रों को उत्सव के लिए बुलाया। यीशु ने कहा कि स्वर्ग भी उसी तरह आनंद मनाता है जब एक व्यक्ति ईश्वर के पास लौटता है। ईश्वर के लिए कोई भी कभी छोटा नहीं।"}
+          }
+        },
+        {
+          "translations": {
+            "en": {"title": "The mustard seed", "text": "Jesus said the kingdom of God is like a mustard seed, one of the smallest of all seeds. A man planted it in his field. It grew and grew until it became a large plant, so big that birds came and made nests in its branches. Small acts of faith and kindness may look tiny, but in time they grow and give shelter to many."},
+            "hi": {"title": "राई का दाना", "text": "यीशु ने कहा कि ईश्वर का राज्य राई के दाने जैसा है, जो सबसे छोटे बीजों में से है। एक आदमी ने उसे अपने खेत में बोया। वह बढ़ता गया और इतना बड़ा पौधा बन गया कि पक्षी आकर उसकी डालियों पर घोंसले बनाने लगे। विश्वास और दया के छोटे काम छोटे दिखते हैं, पर समय के साथ बढ़कर बहुतों को सहारा देते हैं।"}
+          }
+        },
+        {
+          "translations": {
+            "en": {"title": "The sower", "text": "A farmer went out to sow seed. Some fell on the path and birds ate it. Some fell on rocky ground; it sprang up quickly but dried in the sun because it had no roots. Some fell among thorns, which choked it. But some fell on good soil and gave a rich harvest. Jesus explained that the seed is God's word. The good soil is a heart that hears, holds on, and lets it grow with patience."},
+            "hi": {"title": "बीज बोने वाला", "text": "एक किसान बीज बोने निकला। कुछ बीज रास्ते पर गिरे और पक्षी खा गए। कुछ पथरीली ज़मीन पर गिरे; जल्दी उगे पर जड़ न होने से धूप में सूख गए। कुछ काँटों में गिरे, जिन्होंने उन्हें दबा दिया। पर कुछ अच्छी मिट्टी में गिरे और भरपूर फ़सल दी। यीशु ने समझाया कि बीज ईश्वर का वचन है। अच्छी मिट्टी वह हृदय है जो सुनता है, उसे थामे रखता है और धैर्य से बढ़ने देता है।"}
+          }
+        }
+      ]
+    }
+  ]
+}

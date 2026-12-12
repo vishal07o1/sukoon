@@ -1,0 +1,134 @@
+/*
+ * global.css — colours, fonts, buttons and form fields used everywhere.
+ *
+ * Design rules for elders:
+ *  - base text is 20-28px (changed in Settings; everything uses rem so it all scales)
+ *  - every button is at least 56px tall
+ *  - strong contrast (dark text on warm cream)
+ *  - icons always come with words
+ */
+:root {
+  --bg: #fbf6ee;
+  --surface: #ffffff;
+  --text: #2a2118;
+  --muted: #6b5d4f;
+  --border: #e3d8c6;
+  --primary: #1f5f5b;
+  --primary-dark: #154542;
+  --accent: #c8862e;
+  --danger: #b3261e;
+  --success: #2e7d32;
+  --radius: 18px;
+  --nav-height: 4.4rem;
+  --tap: 56px;
+  font-family: "Noto Sans", "Noto Sans Devanagari", "Noto Sans Gurmukhi", "Noto Naskh Arabic", system-ui, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  line-height: 1.6;
+  -webkit-text-size-adjust: 100%;
+}
+
+* { box-sizing: border-box; }
+html, body, #root { margin: 0; height: 100%; }
+body { background: var(--bg); }
+h1, h2, h3 { line-height: 1.3; margin: 0 0 0.5rem; }
+h1 { font-size: 1.5rem; }
+h2 { font-size: 1.2rem; }
+p { margin: 0 0 0.75rem; }
+a { color: var(--primary); }
+button { font: inherit; }
+:focus-visible { outline: 4px solid var(--accent); outline-offset: 2px; }
+
+/* ---------- layout ---------- */
+.app-shell { height: 100dvh; display: flex; flex-direction: column; }
+.app-main { flex: 1; overflow-y: auto; }
+.page { max-width: 42rem; margin: 0 auto; padding: 1rem 1rem 2rem; }
+.splash { height: 100dvh; display: grid; place-items: center; }
+.splash img { width: 96px; animation: pulse 1.4s ease-in-out infinite; }
+@keyframes pulse { 50% { transform: scale(1.1); } }
+
+/* ---------- bottom navigation ---------- */
+.bottom-nav {
+  height: var(--nav-height);
+  display: grid; grid-template-columns: repeat(4, 1fr);
+  background: var(--surface); border-top: 2px solid var(--border);
+  padding-bottom: env(safe-area-inset-bottom);
+}
+.bottom-nav__item {
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  text-decoration: none; color: var(--muted); font-size: 0.7rem; font-weight: 600; gap: 2px;
+}
+.bottom-nav__icon { font-size: 1.3rem; line-height: 1; }
+.bottom-nav__item.active { color: var(--primary); background: #e8f1ef; }
+
+/* ---------- buttons ---------- */
+.btn {
+  min-height: var(--tap); padding: 0.4rem 1.1rem; border-radius: 999px; border: 2px solid transparent;
+  font-weight: 700; font-size: 0.9rem; cursor: pointer; display: inline-flex; align-items: center;
+  justify-content: center; gap: 0.4rem; text-decoration: none; transition: transform 0.1s, background 0.2s;
+}
+.btn:active { transform: scale(0.97); }
+.btn:disabled { opacity: 0.45; cursor: not-allowed; }
+.btn--primary { background: var(--primary); color: #fff; }
+.btn--primary:hover:not(:disabled) { background: var(--primary-dark); }
+.btn--secondary { background: var(--surface); color: var(--primary); border-color: var(--primary); }
+.btn--ghost { background: transparent; color: var(--primary); border-color: var(--border); }
+.btn--link { background: none; color: var(--primary); text-decoration: underline; width: 100%; }
+.btn--block { width: 100%; margin-top: 0.5rem; }
+.btn--small { min-height: 48px; padding: 0.3rem 0.8rem; font-size: 0.8rem; }
+.btn--accept { background: var(--success); color: #fff; }
+.btn--decline, .btn--end { background: var(--danger); color: #fff; }
+.btn--listen { background: var(--accent); color: #fff; }
+.btn--listen.is-playing { background: var(--text); }
+.btn--like { background: var(--surface); color: var(--text); border-color: var(--border); }
+.btn--like.is-liked { border-color: #e57373; background: #fdecea; }
+
+/* ---------- panels and forms ---------- */
+.panel { background: var(--surface); border: 2px solid var(--border); border-radius: var(--radius); padding: 1rem; margin-bottom: 1rem; }
+.panel__title { font-size: 1rem; margin-bottom: 0.75rem; }
+.panel--highlight { background: #eef5f3; border-color: #bcd6d1; text-align: center; }
+.field { display: flex; flex-direction: column; gap: 0.3rem; margin-bottom: 1rem; font-weight: 600; }
+.field small { font-weight: 400; color: var(--muted); font-size: 0.75rem; }
+.input {
+  min-height: var(--tap); width: 100%; padding: 0.5rem 0.8rem; font: inherit; font-size: 1rem;
+  border: 2px solid var(--border); border-radius: 12px; background: #fff; color: var(--text);
+}
+.input:focus { border-color: var(--primary); outline: none; }
+.row { display: flex; gap: 0.5rem; }
+.row .input { flex: 1; min-width: 0; }
+.muted { color: var(--muted); font-size: 0.8rem; }
+.error { color: var(--danger); font-weight: 600; }
+.success { color: var(--success); font-weight: 600; }
+.empty { color: var(--muted); text-align: center; padding: 1rem 0; }
+
+/* segmented control: big side-by-side choices */
+.segmented { display: flex; gap: 0.5rem; }
+.segmented button {
+  flex: 1; min-height: var(--tap); border-radius: 14px; border: 2px solid var(--border);
+  background: var(--surface); color: var(--text); font-weight: 700; cursor: pointer;
+}
+.segmented button.is-selected { background: var(--primary); border-color: var(--primary); color: #fff; }
+.segmented--tabs { margin-bottom: 1rem; }
+
+/* tradition chips */
+.chip-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr)); gap: 0.5rem; margin-top: 0.4rem; }
+.chip {
+  min-height: var(--tap); border-radius: 14px; border: 2px solid var(--border); background: #fff;
+  font-weight: 600; cursor: pointer; display: flex; align-items: center; gap: 0.4rem; padding: 0.3rem 0.7rem;
+  color: var(--text); text-align: left;
+}
+.chip__icon { font-size: 1.2rem; }
+.chip__tick { margin-left: auto; }
+.chip.is-selected { border-color: var(--chip-color); background: color-mix(in srgb, var(--chip-color) 14%, white); }
+
+.badge {
+  display: inline-flex; align-items: center; gap: 0.3rem; font-size: 0.75rem; font-weight: 700;
+  color: var(--badge-color); background: color-mix(in srgb, var(--badge-color) 12%, white);
+  border-radius: 999px; padding: 0.15rem 0.7rem; margin-bottom: 0.5rem;
+}
+
+.toast {
+  position: fixed; left: 50%; bottom: calc(var(--nav-height) + 1rem); transform: translateX(-50%);
+  background: var(--text); color: #fff; padding: 0.8rem 1.2rem; border-radius: 14px; z-index: 50;
+  max-width: 90vw; text-align: center; font-weight: 600;
+}

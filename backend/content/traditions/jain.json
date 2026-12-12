@@ -1,0 +1,84 @@
+{
+  "tradition": "jain",
+  "regions": ["IN", "GB", "US", "global"],
+  "feed": [
+    {
+      "id": "jain-namokar-mantra",
+      "kind": "prayer",
+      "genre": "devotion",
+      "original": "णमो अरिहंताणं। णमो सिद्धाणं। णमो आयरियाणं।\nणमो उवज्झायाणं। णमो लोए सव्वसाहूणं॥",
+      "translations": {
+        "en": {"title": "Namokar Mantra", "text": "I bow to the Arihants, who have conquered inner enemies. I bow to the Siddhas, the liberated souls. I bow to the Acharyas, the spiritual leaders. I bow to the Upadhyayas, the teachers. I bow to all the holy monks and nuns in the world.", "source": "Namokar Mantra (simple meaning)"},
+        "hi": {"title": "णमोकार मंत्र", "text": "अरिहंतों को नमस्कार, जिन्होंने भीतर के शत्रुओं को जीत लिया। सिद्धों को नमस्कार, जो मुक्त आत्माएँ हैं। आचार्यों को नमस्कार। उपाध्यायों, अर्थात् शिक्षकों को नमस्कार। संसार के सभी साधु-साध्वियों को नमस्कार।", "source": "णमोकार मंत्र (सरल अर्थ)"}
+      }
+    },
+    {
+      "id": "jain-parasparopagraho",
+      "kind": "verse",
+      "genre": "wisdom",
+      "original": "परस्परोपग्रहो जीवानाम्",
+      "translations": {
+        "en": {"title": "All life is connected", "text": "Souls help and support one another. Every living being depends on others, so we should live with care for all.", "source": "Tattvartha Sutra 5.21"},
+        "hi": {"title": "सभी जीव जुड़े हैं", "text": "जीव एक-दूसरे का उपकार करते हैं। हर प्राणी दूसरों पर निर्भर है, इसलिए हमें सबके प्रति करुणा से जीना चाहिए।", "source": "तत्त्वार्थ सूत्र 5.21"}
+      }
+    },
+    {
+      "id": "jain-khamemi",
+      "kind": "prayer",
+      "genre": "family",
+      "original": "खामेमि सव्वे जीवा, सव्वे जीवा खमंतु मे।\nमित्ती मे सव्व भूएसु, वेरं मज्झ न केणई॥",
+      "translations": {
+        "en": {"title": "The prayer of forgiveness", "text": "I forgive all living beings, and may all living beings forgive me. I have friendship with all, and enmity with none.", "source": "Kshamapana prayer (Paryushan)"},
+        "hi": {"title": "क्षमा की प्रार्थना", "text": "मैं सभी जीवों को क्षमा करता हूँ, सभी जीव मुझे क्षमा करें। सब प्राणियों से मेरी मित्रता है, किसी से मेरा बैर नहीं।", "source": "क्षमापना सूत्र (पर्युषण)"}
+      }
+    },
+    {
+      "id": "jain-story-chandanbala",
+      "kind": "story",
+      "genre": "devotion",
+      "translations": {
+        "en": {"title": "Chandanbala's offering", "text": "Bhagwan Mahavira once fasted for many months, waiting for a set of special conditions before he would accept food. Chandanbala, a princess who had been sold as a servant, sat chained, with her head shaved, holding a little boiled urad dal in a winnowing basket. She longed to offer it to a holy soul. When Mahavira came near, every condition was met, and he accepted her simple food. Her chains fell away. Later she became the first nun to lead Mahavira's community of women.", "source": "From the life of Bhagwan Mahavira"},
+        "hi": {"title": "चंदनबाला का दान", "text": "भगवान महावीर ने एक बार कई महीनों तक उपवास किया और कुछ विशेष शर्तें पूरी होने पर ही आहार लेने का संकल्प लिया। चंदनबाला, एक राजकुमारी जिसे दासी बनाकर बेच दिया गया था, सिर मुंडाए बेड़ियों में बँधी, सूप में थोड़े से उबले उड़द लिए बैठी थीं। वे किसी संत को दान देना चाहती थीं। जब महावीर पास आए, तो सारी शर्तें पूरी हुईं और उन्होंने उनका सादा आहार ग्रहण किया। चंदनबाला की बेड़ियाँ टूट गईं। आगे चलकर वे महावीर के साध्वी संघ की प्रथम प्रमुख बनीं।", "source": "भगवान महावीर के जीवन से"}
+      }
+    },
+    {
+      "id": "jain-story-elephant",
+      "kind": "story",
+      "genre": "wisdom",
+      "translations": {
+        "en": {"title": "Six blind men and the elephant", "text": "Six blind men touched an elephant for the first time. One felt the leg and said it was like a pillar. One felt the tail and said it was like a rope. Others felt the trunk, ear, belly and tusk and said it was like a pipe, a fan, a wall and a spear. They argued loudly. A wise man said, 'Each of you is partly right. The elephant has all these parts.' Jain teaching calls this Anekantavada: truth has many sides, so listen to others with respect.", "source": "Parable used in Jain teaching (Anekantavada)"},
+        "hi": {"title": "छह अंधे और हाथी", "text": "छह अंधे व्यक्तियों ने पहली बार हाथी को छुआ। एक ने पैर छूकर कहा कि यह खंभे जैसा है। एक ने पूँछ छूकर कहा रस्सी जैसा। बाक़ियों ने सूँड, कान, पेट और दाँत छूकर कहा कि यह नली, पंखे, दीवार और भाले जैसा है। वे झगड़ने लगे। एक ज्ञानी ने कहा, 'तुम सब आंशिक रूप से सही हो। हाथी में ये सभी अंग हैं।' जैन धर्म इसे अनेकांतवाद कहता है: सत्य के कई पहलू होते हैं, इसलिए दूसरों की बात आदर से सुनो।", "source": "जैन शिक्षा का दृष्टांत (अनेकांतवाद)"}
+      }
+    }
+  ],
+  "books": [
+    {
+      "id": "jain-life-of-mahavira",
+      "cover": "🪷",
+      "translations": {
+        "en": {"title": "Life of Bhagwan Mahavira", "description": "The life and teachings of the 24th Tirthankara, in simple words."},
+        "hi": {"title": "भगवान महावीर का जीवन", "description": "24वें तीर्थंकर का जीवन और उपदेश, सरल शब्दों में।"}
+      },
+      "chapters": [
+        {
+          "translations": {
+            "en": {"title": "Prince Vardhamana", "text": "Mahavira was born as Prince Vardhamana in Kundagrama, in today's Bihar, to King Siddhartha and Queen Trishala. Though he lived in a palace, he was gentle and thoughtful from childhood. Out of love and respect for his parents, he waited until after they had passed away. Then, at the age of thirty, he gave away his wealth, left the palace, and set out to find the truth that frees the soul from suffering."},
+            "hi": {"title": "राजकुमार वर्धमान", "text": "महावीर का जन्म आज के बिहार के कुंडग्राम में राजा सिद्धार्थ और रानी त्रिशला के घर राजकुमार वर्धमान के रूप में हुआ। महल में रहकर भी वे बचपन से शांत और विचारशील थे। माता-पिता के प्रति प्रेम और आदर के कारण उन्होंने उनके देहांत तक प्रतीक्षा की। फिर तीस वर्ष की आयु में उन्होंने अपना धन दान कर दिया, महल छोड़ा और उस सत्य की खोज में निकल पड़े जो आत्मा को दुख से मुक्त करता है।"}
+          }
+        },
+        {
+          "translations": {
+            "en": {"title": "Chandkaushik the serpent", "text": "During his years of silent meditation, Mahavira walked through a forest where a deadly snake named Chandkaushik lived. Everyone avoided that path. The snake bit Mahavira's foot, but instead of blood, the story says, milk flowed, and Mahavira only looked at him with calm compassion. He said, 'Awaken, Chandkaushik.' The snake's anger melted. He gave up violence and lived peacefully for the rest of his life. Love can calm even the fiercest anger."},
+            "hi": {"title": "चंडकौशिक नाग", "text": "मौन साधना के वर्षों में महावीर एक ऐसे वन से गुज़रे जहाँ चंडकौशिक नाम का विषैला नाग रहता था। सब उस रास्ते से बचते थे। नाग ने महावीर के पैर में डसा, पर कथा कहती है कि ख़ून की जगह दूध बहा, और महावीर ने उसे केवल शांत करुणा से देखा। उन्होंने कहा, 'बुज्झ, चंडकौशिक, जागो।' नाग का क्रोध पिघल गया। उसने हिंसा छोड़ दी और बाक़ी जीवन शांति से बिताया। प्रेम सबसे तीव्र क्रोध को भी शांत कर सकता है।"}
+          }
+        },
+        {
+          "translations": {
+            "en": {"title": "The five vows", "text": "After twelve and a half years of deep meditation and fasting, Mahavira attained Kevala Jnana, perfect knowledge. He taught for thirty years in the language of ordinary people. His teaching rests on five vows: Ahimsa, do not harm any living being; Satya, speak the truth; Asteya, do not take what is not given; Brahmacharya, self-control; and Aparigraha, do not cling to possessions. He said, 'Live and let live.'"},
+            "hi": {"title": "पाँच व्रत", "text": "साढ़े बारह वर्षों की गहन साधना और तप के बाद महावीर को केवल ज्ञान प्राप्त हुआ। उन्होंने तीस वर्ष तक आम लोगों की भाषा में उपदेश दिया। उनकी शिक्षा पाँच व्रतों पर टिकी है: अहिंसा, किसी जीव को कष्ट न दो; सत्य, सच बोलो; अस्तेय, बिना दिए कुछ मत लो; ब्रह्मचर्य, संयम रखो; और अपरिग्रह, वस्तुओं से मोह न रखो। उन्होंने कहा, 'जियो और जीने दो।'"}
+          }
+        }
+      ]
+    }
+  ]
+}

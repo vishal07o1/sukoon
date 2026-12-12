@@ -1,0 +1,84 @@
+{
+  "tradition": "hindu",
+  "regions": ["IN", "NP", "GB", "US", "CA", "AE", "global"],
+  "feed": [
+    {
+      "id": "hindu-gita-2-47",
+      "kind": "verse",
+      "genre": "wisdom",
+      "original": "कर्मण्येवाधिकारस्ते मा फलेषु कदाचन।\nमा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि॥",
+      "translations": {
+        "en": {"title": "Do your duty", "text": "You have a right to your work, but never to its results. Do not work only for the reward, and do not give up doing your work either.", "source": "Bhagavad Gita 2.47"},
+        "hi": {"title": "अपना कर्म करो", "text": "तुम्हारा अधिकार केवल कर्म करने में है, उसके फल में कभी नहीं। फल की इच्छा से कर्म मत करो, और कर्म करना छोड़ो भी मत।", "source": "भगवद्गीता 2.47"}
+      }
+    },
+    {
+      "id": "hindu-gita-2-20",
+      "kind": "verse",
+      "genre": "comfort",
+      "original": "न जायते म्रियते वा कदाचिन्नायं भूत्वा भविता वा न भूयः।\nअजो नित्यः शाश्वतोऽयं पुराणो न हन्यते हन्यमाने शरीरे॥",
+      "translations": {
+        "en": {"title": "The soul never dies", "text": "The soul is never born and never dies. It did not begin, and it will not end. It is unborn, eternal and ancient. When the body is destroyed, the soul is not destroyed.", "source": "Bhagavad Gita 2.20"},
+        "hi": {"title": "आत्मा अमर है", "text": "आत्मा न कभी जन्म लेती है, न कभी मरती है। न इसका आरंभ है, न अंत। यह अजन्मी, नित्य और सनातन है। शरीर के नष्ट होने पर भी आत्मा नष्ट नहीं होती।", "source": "भगवद्गीता 2.20"}
+      }
+    },
+    {
+      "id": "hindu-gita-6-5",
+      "kind": "verse",
+      "genre": "wisdom",
+      "original": "उद्धरेदात्मनात्मानं नात्मानमवसादयेत्।\nआत्मैव ह्यात्मनो बन्धुरात्मैव रिपुरात्मनः॥",
+      "translations": {
+        "en": {"title": "Be your own friend", "text": "Lift yourself up by your own effort; do not let yourself sink down. Your own mind can be your best friend, and it can also be your enemy.", "source": "Bhagavad Gita 6.5"},
+        "hi": {"title": "स्वयं के मित्र बनो", "text": "अपने आप को स्वयं ऊपर उठाओ, स्वयं को गिरने मत दो। मनुष्य का मन ही उसका सबसे अच्छा मित्र है, और वही उसका शत्रु भी बन सकता है।", "source": "भगवद्गीता 6.5"}
+      }
+    },
+    {
+      "id": "hindu-story-shabari",
+      "kind": "story",
+      "genre": "devotion",
+      "translations": {
+        "en": {"title": "Shabari's berries", "text": "Shabari was an old woman who waited many years in her small hut for Lord Rama. Every morning she swept the path and picked fresh berries. When Rama finally came, she tasted each berry first so she could give him only the sweet ones. Lakshmana was surprised, but Rama ate them with joy. He said that he does not look at caste, wealth or age, only at the love in a person's heart.", "source": "From the Ramayana tradition"},
+        "hi": {"title": "शबरी के बेर", "text": "शबरी एक वृद्ध स्त्री थीं जिन्होंने अपनी छोटी सी कुटिया में कई वर्षों तक भगवान राम की प्रतीक्षा की। हर सुबह वे रास्ता साफ़ करतीं और ताज़े बेर तोड़तीं। जब राम आए, तो उन्होंने हर बेर चखकर केवल मीठे बेर ही उन्हें दिए। लक्ष्मण को आश्चर्य हुआ, पर राम ने बड़े प्रेम से वे बेर खाए। उन्होंने कहा कि वे जाति, धन या आयु नहीं, केवल हृदय का प्रेम देखते हैं।", "source": "रामायण परंपरा से"}
+      }
+    },
+    {
+      "id": "hindu-story-sudama",
+      "kind": "story",
+      "genre": "family",
+      "translations": {
+        "en": {"title": "Krishna and his old friend Sudama", "text": "Sudama was a poor Brahmin who had studied with Krishna as a boy. Years later his wife urged him to visit Krishna, now a king. Sudama went with only a small bundle of flattened rice as a gift, feeling shy. But Krishna ran barefoot to meet him, washed his feet with tears of joy, and happily ate the rice. Sudama did not ask for anything, yet when he returned home he found his hut had become a fine house. True friendship does not change with time or wealth.", "source": "From the Bhagavata Purana"},
+        "hi": {"title": "कृष्ण और उनके पुराने मित्र सुदामा", "text": "सुदामा एक गरीब ब्राह्मण थे जो बचपन में कृष्ण के साथ पढ़े थे। वर्षों बाद पत्नी के कहने पर वे राजा बने कृष्ण से मिलने गए। उपहार में केवल थोड़े से चिउड़े ले गए और संकोच करते रहे। पर कृष्ण नंगे पाँव दौड़कर उनसे मिले, आनंद के आँसुओं से उनके पैर धोए और प्रेम से चिउड़े खाए। सुदामा ने कुछ नहीं माँगा, फिर भी घर लौटे तो उनकी झोपड़ी सुंदर घर बन चुकी थी। सच्ची मित्रता समय या धन से नहीं बदलती।", "source": "भागवत पुराण से"}
+      }
+    }
+  ],
+  "books": [
+    {
+      "id": "hindu-ramayana-stories",
+      "cover": "🏹",
+      "translations": {
+        "en": {"title": "Stories from the Ramayana", "description": "Simple retellings of key moments from the life of Lord Rama."},
+        "hi": {"title": "रामायण की कथाएँ", "description": "भगवान राम के जीवन के मुख्य प्रसंग, सरल भाषा में।"}
+      },
+      "chapters": [
+        {
+          "translations": {
+            "en": {"title": "Rama keeps his father's word", "text": "King Dasharatha of Ayodhya had once promised Queen Kaikeyi two wishes. On the day Rama was to be crowned, Kaikeyi asked that her son Bharata become king and that Rama live in the forest for fourteen years. The king was heartbroken. But Rama smiled and said that a father's promise must be kept. He gave up the throne without anger. Sita, his wife, and Lakshmana, his brother, chose to go with him. The whole city wept as they left. Rama showed that keeping one's word and respecting one's parents is greater than any kingdom."},
+            "hi": {"title": "राम ने पिता का वचन निभाया", "text": "अयोध्या के राजा दशरथ ने कभी रानी कैकेयी को दो वर देने का वचन दिया था। जिस दिन राम का राज्याभिषेक होना था, कैकेयी ने माँगा कि उनका पुत्र भरत राजा बने और राम चौदह वर्ष वन में रहें। राजा का हृदय टूट गया। पर राम ने मुस्कुराकर कहा कि पिता का वचन निभाना ही धर्म है। उन्होंने बिना क्रोध के राज्य त्याग दिया। पत्नी सीता और भाई लक्ष्मण भी उनके साथ चल पड़े। पूरा नगर रो पड़ा। राम ने दिखाया कि वचन निभाना और माता-पिता का सम्मान किसी भी राज्य से बड़ा है।"}
+          }
+        },
+        {
+          "translations": {
+            "en": {"title": "Bharata and the sandals", "text": "When Bharata returned and learned what had happened, he refused to be king. He went to the forest and begged Rama to come back. Rama gently said he must complete the fourteen years. So Bharata asked for Rama's wooden sandals. He carried them on his head back to Ayodhya and placed them on the throne. For fourteen years he ruled only as Rama's servant, living simply outside the city. The love between these brothers is remembered even today as an example for every family."},
+            "hi": {"title": "भरत और खड़ाऊँ", "text": "जब भरत लौटे और सब जाना, तो उन्होंने राजा बनने से मना कर दिया। वे वन गए और राम से लौटने की विनती की। राम ने प्रेम से कहा कि उन्हें चौदह वर्ष पूरे करने हैं। तब भरत ने राम की खड़ाऊँ माँगीं। उन्हें सिर पर रखकर वे अयोध्या लौटे और सिंहासन पर रख दिया। चौदह वर्ष तक वे केवल राम के सेवक बनकर, नगर के बाहर सादगी से रहकर राज्य चलाते रहे। इन भाइयों का प्रेम आज भी हर परिवार के लिए उदाहरण है।"}
+          }
+        },
+        {
+          "translations": {
+            "en": {"title": "Hanuman finds Sita", "text": "Ravana, the king of Lanka, carried Sita away. Rama searched everywhere with the help of Hanuman and the monkey army. Hanuman, remembering Rama's name, leapt across the great ocean to Lanka. In the Ashoka garden he found Sita, sad but faithful. He gave her Rama's ring so she would know he was a true messenger. Sita's hope returned. Hanuman's courage came from his devotion; he believed that with Rama's name, nothing is impossible."},
+            "hi": {"title": "हनुमान ने सीता को खोजा", "text": "लंका का राजा रावण सीता का हरण कर ले गया। राम ने हनुमान और वानर सेना के साथ हर जगह खोज की। राम का नाम लेकर हनुमान विशाल समुद्र लाँघकर लंका पहुँचे। अशोक वाटिका में उन्हें दुखी पर अडिग सीता मिलीं। उन्होंने सीता को राम की अँगूठी दी ताकि वे जान सकें कि वे सच्चे दूत हैं। सीता की आशा लौट आई। हनुमान का साहस उनकी भक्ति से आया था; उनका विश्वास था कि राम के नाम से कुछ भी असंभव नहीं।"}
+          }
+        }
+      ]
+    }
+  ]
+}

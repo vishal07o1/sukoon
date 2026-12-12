@@ -1,0 +1,83 @@
+{
+  "tradition": "sikh",
+  "regions": ["IN", "GB", "CA", "US", "global"],
+  "feed": [
+    {
+      "id": "sikh-mool-mantar",
+      "kind": "prayer",
+      "genre": "devotion",
+      "original": "ੴ ਸਤਿ ਨਾਮੁ ਕਰਤਾ ਪੁਰਖੁ ਨਿਰਭਉ ਨਿਰਵੈਰੁ ਅਕਾਲ ਮੂਰਤਿ ਅਜੂਨੀ ਸੈਭੰ ਗੁਰ ਪ੍ਰਸਾਦਿ ॥",
+      "translations": {
+        "en": {"title": "Mool Mantar", "text": "There is one God. Truth is His name. He is the Creator, without fear and without hate. He is timeless, beyond birth, and exists by Himself. He is known by the Guru's grace.", "source": "Guru Granth Sahib, opening (simple meaning)"},
+        "hi": {"title": "मूल मंत्र", "text": "ईश्वर एक है। उसका नाम सत्य है। वही सृष्टिकर्ता है, वह निर्भय है और किसी से बैर नहीं रखता। वह काल से परे है, जन्म से परे है, और स्वयं से प्रकट है। गुरु की कृपा से उसे जाना जाता है।", "source": "गुरु ग्रंथ साहिब, आरंभ (सरल अर्थ)"}
+      }
+    },
+    {
+      "id": "sikh-ardas-chardi-kala",
+      "kind": "prayer",
+      "genre": "comfort",
+      "original": "ਨਾਨਕ ਨਾਮ ਚੜ੍ਹਦੀ ਕਲਾ, ਤੇਰੇ ਭਾਣੇ ਸਰਬੱਤ ਦਾ ਭਲਾ",
+      "translations": {
+        "en": {"title": "Always in high spirits", "text": "O Nanak, through God's name may our spirits always stay high. By Your will, may there be good for everyone.", "source": "From the Ardas (daily prayer)"},
+        "hi": {"title": "सदा चढ़दी कला", "text": "हे नानक, प्रभु के नाम से हमारा मन सदा उत्साह में रहे। तेरी इच्छा से सबका भला हो।", "source": "अरदास (दैनिक प्रार्थना) से"}
+      }
+    },
+    {
+      "id": "sikh-three-pillars",
+      "kind": "teaching",
+      "genre": "wisdom",
+      "translations": {
+        "en": {"title": "Three simple rules for life", "text": "Guru Nanak taught three simple rules. Naam Japo: remember God with love. Kirat Karo: earn your living honestly with your own hands. Vand Chhako: share what you have with those in need. A life built on these three is a happy life.", "source": "Teachings of Guru Nanak Dev Ji"},
+        "hi": {"title": "जीवन के तीन सरल नियम", "text": "गुरु नानक देव जी ने तीन सरल नियम सिखाए। नाम जपो: प्रेम से प्रभु को याद करो। किरत करो: ईमानदारी से अपनी मेहनत की कमाई करो। वंड छको: जो है उसे ज़रूरतमंदों के साथ बाँटो। इन तीनों पर बना जीवन सुखी जीवन है।", "source": "गुरु नानक देव जी की शिक्षा"}
+      }
+    },
+    {
+      "id": "sikh-story-sacha-sauda",
+      "kind": "story",
+      "genre": "story",
+      "translations": {
+        "en": {"title": "The true bargain", "text": "When Nanak was young, his father gave him twenty rupees and told him to make a good business deal. On the way to the market, Nanak met a group of holy men who had not eaten for days. He used all the money to buy them food. When he came home empty-handed, his father was angry. Nanak calmly said that feeding the hungry was the truest bargain he could make. Today, free community kitchens called langar carry on this spirit.", "source": "Sakhi of Guru Nanak"},
+        "hi": {"title": "सच्चा सौदा", "text": "जब नानक छोटे थे, उनके पिता ने उन्हें बीस रुपये देकर कोई अच्छा सौदा करने भेजा। बाज़ार जाते समय नानक को साधुओं का एक समूह मिला जो कई दिनों से भूखा था। उन्होंने सारे पैसों से उनके लिए भोजन ख़रीद दिया। ख़ाली हाथ लौटने पर पिता नाराज़ हुए। नानक ने शांति से कहा कि भूखों को भोजन कराना ही सबसे सच्चा सौदा है। आज लंगर की परंपरा इसी भावना को आगे बढ़ाती है।", "source": "गुरु नानक की साखी"}
+      }
+    },
+    {
+      "id": "sikh-story-bhai-lalo",
+      "kind": "story",
+      "genre": "wisdom",
+      "translations": {
+        "en": {"title": "Bhai Lalo's simple bread", "text": "Guru Nanak stayed with Bhai Lalo, a poor carpenter who earned his food by honest work. A rich man named Malik Bhago held a great feast and was upset that the Guru did not come. When asked why, Guru Nanak took Lalo's dry bread in one hand and Bhago's rich food in the other, and pressed them. From Lalo's bread came milk; from Bhago's came blood. The Guru explained that food earned honestly is pure, while food from cheating others carries their pain.", "source": "Sakhi of Guru Nanak"},
+        "hi": {"title": "भाई लालो की सूखी रोटी", "text": "गुरु नानक भाई लालो के घर ठहरे, जो एक गरीब बढ़ई थे और ईमानदारी से कमाते थे। मलिक भागो नाम के एक धनी व्यक्ति ने बड़ा भोज रखा और गुरु के न आने पर नाराज़ हुआ। पूछने पर गुरु नानक ने एक हाथ में लालो की सूखी रोटी और दूसरे में भागो का पकवान लेकर दबाया। लालो की रोटी से दूध निकला, भागो के पकवान से ख़ून। गुरु ने समझाया कि ईमानदारी की कमाई पवित्र है, और दूसरों को लूटकर कमाया भोजन उनका दुख साथ लाता है।", "source": "गुरु नानक की साखी"}
+      }
+    }
+  ],
+  "books": [
+    {
+      "id": "sikh-sakhis-guru-nanak",
+      "cover": "📿",
+      "translations": {
+        "en": {"title": "Sakhis of Guru Nanak", "description": "Short true-life stories from the journeys of Guru Nanak Dev Ji."},
+        "hi": {"title": "गुरु नानक की साखियाँ", "description": "गुरु नानक देव जी की यात्राओं से छोटी-छोटी कथाएँ।"}
+      },
+      "chapters": [
+        {
+          "translations": {
+            "en": {"title": "Three days in the river Bein", "text": "Guru Nanak worked in Sultanpur and bathed in the river Bein each morning. One day he went into the water and did not come out. People searched for three days and believed he had drowned. On the third day he returned, calm and shining. His first words were: 'There is no Hindu, there is no Muslim.' He meant that God sees all people as one family. After this he began his long journeys to share this message."},
+            "hi": {"title": "बेईं नदी में तीन दिन", "text": "गुरु नानक सुल्तानपुर में काम करते थे और हर सुबह बेईं नदी में स्नान करते थे। एक दिन वे पानी में गए और बाहर नहीं आए। लोग तीन दिन खोजते रहे और मान बैठे कि वे डूब गए। तीसरे दिन वे शांत और तेजस्वी होकर लौटे। उनके पहले शब्द थे: 'न कोई हिंदू, न कोई मुसलमान।' उनका अर्थ था कि ईश्वर सब लोगों को एक परिवार के रूप में देखता है। इसके बाद उन्होंने यह संदेश फैलाने के लिए लंबी यात्राएँ आरंभ कीं।"}
+          }
+        },
+        {
+          "translations": {
+            "en": {"title": "Where is God not?", "text": "On his travels Guru Nanak reached Mecca. Tired, he lay down to rest with his feet towards the Kaaba. A caretaker angrily told him not to point his feet at the house of God. Guru Nanak gently replied, 'Then please turn my feet in the direction where God is not.' The man understood that God is everywhere, in every direction and in every heart."},
+            "hi": {"title": "ईश्वर कहाँ नहीं है?", "text": "अपनी यात्राओं में गुरु नानक मक्का पहुँचे। थककर वे काबा की ओर पैर करके लेट गए। एक सेवक ने गुस्से में कहा कि ईश्वर के घर की ओर पैर मत करो। गुरु नानक ने प्रेम से उत्तर दिया, 'तो मेरे पैर उस दिशा में कर दो जहाँ ईश्वर न हो।' वह व्यक्ति समझ गया कि ईश्वर हर दिशा में और हर हृदय में है।"}
+          }
+        },
+        {
+          "translations": {
+            "en": {"title": "Sajjan the thug", "text": "Sajjan ran a rest house for travellers. He looked holy, but at night he robbed and harmed his guests. Guru Nanak stayed there and, before sleeping, sang a hymn about how bright clothes cannot hide a dark heart. Sajjan listened, and his heart broke open. He fell at the Guru's feet and confessed. The Guru told him to give back what he had stolen and serve others. Sajjan turned his rest house into a place of prayer. No one is too far gone to change."},
+            "hi": {"title": "सज्जन ठग", "text": "सज्जन यात्रियों के लिए एक सराय चलाता था। वह धार्मिक दिखता था, पर रात में मेहमानों को लूटता था। गुरु नानक वहाँ ठहरे और सोने से पहले एक शबद गाया कि उजले कपड़े काले मन को नहीं छिपा सकते। सज्जन ने सुना और उसका मन पिघल गया। वह गुरु के चरणों में गिरकर अपने पाप मान गया। गुरु ने उसे चुराया धन लौटाने और दूसरों की सेवा करने को कहा। सज्जन ने अपनी सराय को प्रार्थना का स्थान बना दिया। कोई भी इंसान बदलने से बहुत दूर नहीं होता।"}
+          }
+        }
+      ]
+    }
+  ]
+}

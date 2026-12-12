@@ -1,0 +1,29 @@
+{
+  "languages": [
+    {"code": "hi", "name": "हिन्दी", "tts": "hi-IN"},
+    {"code": "en", "name": "English", "tts": "en-IN"}
+  ],
+  "regions": [
+    {"code": "IN", "name": {"en": "India", "hi": "भारत"}},
+    {"code": "NP", "name": {"en": "Nepal", "hi": "नेपाल"}},
+    {"code": "GB", "name": {"en": "United Kingdom", "hi": "यूनाइटेड किंगडम"}},
+    {"code": "US", "name": {"en": "United States", "hi": "अमेरिका"}},
+    {"code": "CA", "name": {"en": "Canada", "hi": "कनाडा"}},
+    {"code": "AE", "name": {"en": "UAE", "hi": "यूएई"}}
+  ],
+  "traditions": [
+    {"id": "hindu",    "icon": "🕉️", "color": "#E8833A", "name": {"en": "Hindu",     "hi": "हिन्दू"}},
+    {"id": "sikh",     "icon": "☬",  "color": "#1F6FB2", "name": {"en": "Sikh",      "hi": "सिख"}},
+    {"id": "islam",    "icon": "☪️", "color": "#1E8A5A", "name": {"en": "Islam",     "hi": "इस्लाम"}},
+    {"id": "christian","icon": "✝️", "color": "#7A4FB0", "name": {"en": "Christian", "hi": "ईसाई"}},
+    {"id": "jain",     "icon": "🙏", "color": "#C9A227", "name": {"en": "Jain",      "hi": "जैन"}},
+    {"id": "buddhist", "icon": "☸️", "color": "#B5562E", "name": {"en": "Buddhist",  "hi": "बौद्ध"}}
+  ],
+  "genres": {
+    "wisdom":   {"en": "Wisdom",   "hi": "ज्ञान"},
+    "devotion": {"en": "Devotion", "hi": "भक्ति"},
+    "comfort":  {"en": "Comfort",  "hi": "सांत्वना"},
+    "family":   {"en": "Family",   "hi": "परिवार"},
+    "story":    {"en": "Story",    "hi": "कथा"}
+  }
+}

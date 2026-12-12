@@ -1,0 +1,84 @@
+{
+  "tradition": "buddhist",
+  "regions": ["IN", "NP", "US", "GB", "global"],
+  "feed": [
+    {
+      "id": "buddhist-dhammapada-5",
+      "kind": "verse",
+      "genre": "wisdom",
+      "original": "न हि वेरेन वेरानि, सम्मन्तीध कुदाचनं।\nअवेरेन च सम्मन्ति, एस धम्मो सनन्तनो॥",
+      "translations": {
+        "en": {"title": "Hatred ends with love", "text": "Hatred is never ended by hatred in this world. It is ended only by non-hatred. This is an eternal law.", "source": "Dhammapada 5"},
+        "hi": {"title": "बैर से बैर नहीं मिटता", "text": "इस संसार में बैर से बैर कभी शांत नहीं होता। बैर केवल अबैर, यानी प्रेम से शांत होता है। यही सनातन नियम है।", "source": "धम्मपद 5"}
+      }
+    },
+    {
+      "id": "buddhist-dhammapada-204",
+      "kind": "verse",
+      "genre": "comfort",
+      "original": "आरोग्य परमा लाभा, सन्तुट्ठि परमं धनं।\nविस्सास परमा ञाति, निब्बानं परमं सुखं॥",
+      "translations": {
+        "en": {"title": "The greatest wealth", "text": "Health is the greatest gain. Contentment is the greatest wealth. A trusted friend is the best relative. Nibbana is the highest happiness.", "source": "Dhammapada 204"},
+        "hi": {"title": "सबसे बड़ा धन", "text": "आरोग्य सबसे बड़ा लाभ है। संतोष सबसे बड़ा धन है। विश्वासी मित्र सबसे अच्छा संबंधी है। निर्वाण सबसे बड़ा सुख है।", "source": "धम्मपद 204"}
+      }
+    },
+    {
+      "id": "buddhist-metta",
+      "kind": "prayer",
+      "genre": "devotion",
+      "original": "सब्बे सत्ता भवन्तु सुखितत्ता।",
+      "translations": {
+        "en": {"title": "May all beings be happy", "text": "May all beings be happy. May they be safe and free from fear. May they live with ease. This is the loving-kindness wish, Metta, said for oneself, for loved ones, and for every living being.", "source": "Metta (loving-kindness) blessing"},
+        "hi": {"title": "सभी प्राणी सुखी हों", "text": "सभी प्राणी सुखी हों। वे सुरक्षित और भय से मुक्त हों। वे सहजता से जियें। यह मैत्री की कामना है, जो अपने लिए, अपनों के लिए और हर जीव के लिए की जाती है।", "source": "मेत्ता (मैत्री) आशीर्वाद"}
+      }
+    },
+    {
+      "id": "buddhist-story-kisa-gotami",
+      "kind": "story",
+      "genre": "comfort",
+      "translations": {
+        "en": {"title": "Kisa Gotami and the mustard seed", "text": "Kisa Gotami's young child died, and in her grief she carried him from house to house asking for medicine. Someone sent her to the Buddha. He said gently, 'Bring me a mustard seed from a home where no one has ever died.' She went from door to door. Every family welcomed her, but every family had lost someone. Slowly she understood that loss touches everyone and that she was not alone. Her heart found peace, and she became a disciple of the Buddha.", "source": "From the Buddhist tradition (retold)"},
+        "hi": {"title": "किसा गोतमी और सरसों का दाना", "text": "किसा गोतमी के छोटे बच्चे की मृत्यु हो गई। दुख में वे उसे लेकर घर-घर दवा माँगती फिरीं। किसी ने उन्हें बुद्ध के पास भेजा। बुद्ध ने प्रेम से कहा, 'ऐसे घर से सरसों का एक दाना ले आओ जहाँ कभी किसी की मृत्यु न हुई हो।' वे द्वार-द्वार गईं। हर परिवार ने उनका स्वागत किया, पर हर परिवार ने किसी अपने को खोया था। धीरे-धीरे वे समझ गईं कि बिछड़ना सबके जीवन में आता है और वे अकेली नहीं हैं। उनके मन को शांति मिली और वे बुद्ध की शिष्या बन गईं।", "source": "बौद्ध परंपरा से (पुनःकथन)"}
+      }
+    },
+    {
+      "id": "buddhist-story-hare",
+      "kind": "story",
+      "genre": "story",
+      "translations": {
+        "en": {"title": "The hare in the moon", "text": "Long ago, the Bodhisattva was born as a wise hare who lived with a monkey, a jackal and an otter. On a holy day, an old traveller came asking for food. The monkey brought fruit, the jackal brought curd, the otter brought fish. The hare had only grass. So he lit a fire and jumped in to offer himself. But the fire did not burn him. The traveller was the god Sakka in disguise, who drew the image of the hare on the moon so the world would always remember his generosity.", "source": "Sasa Jataka (retold)"},
+        "hi": {"title": "चाँद में खरगोश", "text": "बहुत पहले बोधिसत्व एक बुद्धिमान खरगोश के रूप में जन्मे, जो एक बंदर, एक सियार और एक ऊदबिलाव के साथ रहते थे। एक पवित्र दिन एक बूढ़ा यात्री भोजन माँगने आया। बंदर फल लाया, सियार दही, ऊदबिलाव मछली। खरगोश के पास केवल घास थी। तो उसने आग जलाई और स्वयं को अर्पित करने के लिए उसमें कूद गया। पर आग ने उसे नहीं जलाया। वह यात्री वेश बदले देवता सक्क थे, जिन्होंने चाँद पर खरगोश का चित्र बना दिया ताकि संसार उसकी उदारता सदा याद रखे।", "source": "शश जातक (पुनःकथन)"}
+      }
+    }
+  ],
+  "books": [
+    {
+      "id": "buddhist-life-of-buddha",
+      "cover": "🌳",
+      "translations": {
+        "en": {"title": "Life of the Buddha", "description": "How Prince Siddhartha became the Buddha, the Awakened One."},
+        "hi": {"title": "बुद्ध का जीवन", "description": "राजकुमार सिद्धार्थ कैसे बुद्ध, यानी जागृत, बने।"}
+      },
+      "chapters": [
+        {
+          "translations": {
+            "en": {"title": "The four sights", "text": "Prince Siddhartha grew up in Kapilavastu, kept inside the palace so he would never see sadness. One day he went out with his charioteer and saw an old man, then a sick man, then a dead body being carried away. He understood that every person grows old, falls ill and dies. Finally he saw a calm wandering monk. Siddhartha decided to leave the palace and seek a way beyond suffering."},
+            "hi": {"title": "चार दृश्य", "text": "राजकुमार सिद्धार्थ कपिलवस्तु के महल में पले, जहाँ उन्हें कोई दुख देखने नहीं दिया जाता था। एक दिन वे सारथी के साथ बाहर गए और एक वृद्ध, फिर एक रोगी, फिर एक शव यात्रा देखी। वे समझ गए कि हर व्यक्ति बूढ़ा होता है, बीमार पड़ता है और मरता है। अंत में उन्होंने एक शांत संन्यासी को देखा। सिद्धार्थ ने महल छोड़कर दुख से पार जाने का मार्ग खोजने का निश्चय किया।"}
+          }
+        },
+        {
+          "translations": {
+            "en": {"title": "Awakening under the Bodhi tree", "text": "For six years Siddhartha tried hard fasting until he was nearly skin and bones, but it did not bring wisdom. He accepted a bowl of rice and milk from a village woman named Sujata and chose the middle way: neither too much comfort nor too much hardship. At Bodh Gaya he sat under a peepal tree and vowed not to rise until he understood. On a full-moon night he became the Buddha, the Awakened One."},
+            "hi": {"title": "बोधि वृक्ष के नीचे ज्ञान", "text": "छह वर्षों तक सिद्धार्थ ने कठोर उपवास किया, यहाँ तक कि शरीर हड्डियों का ढाँचा रह गया, पर ज्ञान नहीं मिला। उन्होंने सुजाता नाम की गाँव की स्त्री से खीर स्वीकार की और मध्यम मार्ग चुना: न अधिक सुख, न अधिक कष्ट। बोधगया में वे एक पीपल के पेड़ के नीचे बैठ गए और संकल्प लिया कि समझे बिना नहीं उठेंगे। पूर्णिमा की रात वे बुद्ध, यानी जागृत, बन गए।"}
+          }
+        },
+        {
+          "translations": {
+            "en": {"title": "Angulimala", "text": "Angulimala was a feared robber who harmed many people. One day he chased the Buddha, who was walking calmly ahead. Though Angulimala ran with all his strength, he could not catch up. He shouted, 'Stop!' The Buddha replied, 'I have stopped. It is you who have not stopped.' He meant that he had stopped harming others. These words touched Angulimala deeply. He threw away his weapons, became a monk, and spent the rest of his life in peace and kindness."},
+            "hi": {"title": "अंगुलिमाल", "text": "अंगुलिमाल एक भयानक डाकू था जिसने बहुतों को हानि पहुँचाई थी। एक दिन उसने बुद्ध का पीछा किया, जो शांति से आगे चल रहे थे। पूरी ताक़त से दौड़कर भी वह उन तक नहीं पहुँच पाया। वह चिल्लाया, 'रुको!' बुद्ध ने कहा, 'मैं तो रुक गया हूँ, तुम नहीं रुके।' उनका अर्थ था कि उन्होंने दूसरों को हानि पहुँचाना छोड़ दिया है। ये शब्द अंगुलिमाल के मन में उतर गए। उसने हथियार फेंक दिए, भिक्षु बन गया और बाक़ी जीवन शांति और दया में बिताया।"}
+          }
+        }
+      ]
+    }
+  ]
+}

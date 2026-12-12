@@ -1,0 +1,86 @@
+{
+  "tradition": "islam",
+  "regions": ["IN", "AE", "GB", "US", "CA", "global"],
+  "feed": [
+    {
+      "id": "islam-al-fatiha",
+      "kind": "prayer",
+      "genre": "devotion",
+      "original": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+      "translations": {
+        "en": {"title": "The Opening (Al-Fatiha)", "text": "In the name of God, the Most Gracious, the Most Merciful. All praise is for God, Lord of all the worlds, the Most Gracious, the Most Merciful, Master of the Day of Judgement. You alone we worship, and You alone we ask for help. Guide us on the straight path.", "source": "Quran, Surah 1 (simple meaning)"},
+        "hi": {"title": "सूरह अल-फ़ातिहा", "text": "अल्लाह के नाम से, जो बड़ा कृपालु और अत्यंत दयावान है। सारी प्रशंसा अल्लाह के लिए है, जो सारे संसारों का पालनहार है, बड़ा कृपालु, अत्यंत दयावान, न्याय के दिन का मालिक। हम केवल तेरी ही उपासना करते हैं और केवल तुझसे ही सहायता माँगते हैं। हमें सीधा मार्ग दिखा।", "source": "क़ुरआन, सूरह 1 (सरल अर्थ)"}
+      }
+    },
+    {
+      "id": "islam-94-5",
+      "kind": "verse",
+      "genre": "comfort",
+      "original": "فَإِنَّ مَعَ ٱلْعُسْرِ يُسْرًا ۝ إِنَّ مَعَ ٱلْعُسْرِ يُسْرًا",
+      "translations": {
+        "en": {"title": "With hardship comes ease", "text": "So surely, with every hardship there is ease. Surely, with every hardship there is ease.", "source": "Quran 94:5-6 (simple meaning)"},
+        "hi": {"title": "कठिनाई के साथ आसानी है", "text": "निश्चय ही हर कठिनाई के साथ आसानी है। निश्चय ही हर कठिनाई के साथ आसानी है।", "source": "क़ुरआन 94:5-6 (सरल अर्थ)"}
+      }
+    },
+    {
+      "id": "islam-2-286",
+      "kind": "verse",
+      "genre": "comfort",
+      "original": "لَا يُكَلِّفُ ٱللَّهُ نَفْسًا إِلَّا وُسْعَهَا",
+      "translations": {
+        "en": {"title": "Never more than you can bear", "text": "God does not place on any soul a burden greater than it can carry.", "source": "Quran 2:286 (simple meaning)"},
+        "hi": {"title": "सहन से अधिक बोझ नहीं", "text": "अल्लाह किसी भी जान पर उसकी सामर्थ्य से अधिक बोझ नहीं डालता।", "source": "क़ुरआन 2:286 (सरल अर्थ)"}
+      }
+    },
+    {
+      "id": "islam-17-23",
+      "kind": "verse",
+      "genre": "family",
+      "original": "رَّبِّ ٱرْحَمْهُمَا كَمَا رَبَّيَانِى صَغِيرًا",
+      "translations": {
+        "en": {"title": "Kindness to parents in old age", "text": "Be good to your parents. If one or both of them reach old age with you, do not say even 'uff' to them, and do not scold them; speak to them with respect. Lower to them the wing of humility out of mercy, and pray: 'My Lord, have mercy on them, as they raised me when I was small.'", "source": "Quran 17:23-24 (simple meaning)"},
+        "hi": {"title": "बुढ़ापे में माता-पिता से भलाई", "text": "माता-पिता के साथ भलाई करो। यदि उनमें से एक या दोनों तुम्हारे सामने बुढ़ापे को पहुँचें, तो उन्हें 'उफ़' तक न कहो और न झिड़को, बल्कि उनसे आदर से बात करो। दया से उनके आगे नम्र रहो और दुआ करो: 'हे मेरे रब, उन पर दया कर, जैसे उन्होंने बचपन में मुझे पाला।'", "source": "क़ुरआन 17:23-24 (सरल अर्थ)"}
+      }
+    },
+    {
+      "id": "islam-story-yunus",
+      "kind": "story",
+      "genre": "story",
+      "original": "لَّآ إِلَٰهَ إِلَّآ أَنتَ سُبْحَٰنَكَ إِنِّى كُنتُ مِنَ ٱلظَّٰلِمِينَ",
+      "translations": {
+        "en": {"title": "Prophet Yunus in the whale", "text": "Prophet Yunus left his people in frustration before God had told him to. He boarded a ship, was thrown into the sea, and was swallowed by a great fish. In the deep darkness he did not lose hope. He prayed: 'There is no god but You. Glory be to You. Truly, I have done wrong.' God heard him, and the fish placed him safely on the shore. No darkness is too deep for a sincere prayer.", "source": "From the Quran, 21:87-88 (retold)"},
+        "hi": {"title": "मछली के पेट में हज़रत यूनुस", "text": "हज़रत यूनुस अल्लाह के आदेश से पहले ही निराश होकर अपनी क़ौम को छोड़ गए। वे एक जहाज़ पर चढ़े, समुद्र में गिरा दिए गए और एक बड़ी मछली ने उन्हें निगल लिया। गहरे अँधेरे में भी उन्होंने आशा नहीं छोड़ी। उन्होंने दुआ की: 'तेरे सिवा कोई पूज्य नहीं। तू पवित्र है। निश्चय ही मैंने ग़लती की।' अल्लाह ने उनकी सुनी और मछली ने उन्हें सुरक्षित किनारे पर छोड़ दिया। सच्ची दुआ के लिए कोई अँधेरा बहुत गहरा नहीं।", "source": "क़ुरआन 21:87-88 से (पुनःकथन)"}
+      }
+    }
+  ],
+  "books": [
+    {
+      "id": "islam-stories-of-prophets",
+      "cover": "🌙",
+      "translations": {
+        "en": {"title": "Stories of the Prophets", "description": "Simple retellings of stories of the prophets from the Quran."},
+        "hi": {"title": "पैग़म्बरों की कहानियाँ", "description": "क़ुरआन में आई पैग़म्बरों की कहानियाँ, सरल भाषा में।"}
+      },
+      "chapters": [
+        {
+          "translations": {
+            "en": {"title": "Prophet Nuh and the Ark", "text": "For many hundreds of years, Prophet Nuh called his people to worship one God and to live justly. Only a few listened; others laughed at him. God told him to build a great ark. People mocked him for building a ship on dry land, but Nuh kept working patiently. When the flood came, the believers and pairs of animals were saved inside the ark. Nuh's story teaches patience and trust, even when others do not understand."},
+            "hi": {"title": "हज़रत नूह और नाव", "text": "सैकड़ों वर्षों तक हज़रत नूह ने अपनी क़ौम को एक अल्लाह की उपासना और न्याय से जीने का संदेश दिया। कुछ ही लोगों ने सुना; बाक़ी हँसते रहे। अल्लाह ने उन्हें एक बड़ी नाव बनाने को कहा। लोग सूखी ज़मीन पर जहाज़ बनाने का मज़ाक उड़ाते, पर नूह धैर्य से काम करते रहे। जब बाढ़ आई, तो ईमान वाले और जानवरों के जोड़े नाव में बच गए। नूह की कहानी धैर्य और भरोसा सिखाती है, तब भी जब दूसरे न समझें।"}
+          }
+        },
+        {
+          "translations": {
+            "en": {"title": "Prophet Ibrahim and the fire", "text": "Young Ibrahim saw his people praying to idols made by their own hands. He asked them how stone could hear or help them. The king became angry and ordered that Ibrahim be thrown into a huge fire. Ibrahim was not afraid; he trusted God completely. God commanded: 'O fire, be cool and safe for Ibrahim.' He walked out unharmed. Ibrahim is remembered as the friend of God because his faith never shook."},
+            "hi": {"title": "हज़रत इब्राहीम और आग", "text": "युवा इब्राहीम ने देखा कि उनकी क़ौम अपने ही हाथों से बनी मूर्तियों की पूजा करती है। उन्होंने पूछा कि पत्थर कैसे सुन सकता है या मदद कर सकता है। राजा ने क्रोधित होकर उन्हें भारी आग में डालने का आदेश दिया। इब्राहीम नहीं डरे; उन्हें अल्लाह पर पूरा भरोसा था। अल्लाह ने आदेश दिया: 'ऐ आग, इब्राहीम के लिए ठंडी और सलामती वाली हो जा।' वे सुरक्षित बाहर आ गए। इब्राहीम को अल्लाह का मित्र कहा जाता है क्योंकि उनका ईमान कभी नहीं डगमगाया।"}
+          }
+        },
+        {
+          "translations": {
+            "en": {"title": "Prophet Yusuf forgives his brothers", "text": "Yusuf's jealous brothers threw him into a well when he was a boy. He was sold as a slave in Egypt and later put in prison for something he did not do. Through all this he stayed patient and honest. In time he became a trusted minister of Egypt. Years later, during a famine, his brothers came asking for food without recognising him. Yusuf could have punished them. Instead he said, 'No blame on you today. May God forgive you.' Forgiveness made the family whole again."},
+            "hi": {"title": "हज़रत यूसुफ़ ने भाइयों को माफ़ किया", "text": "ईर्ष्यालु भाइयों ने बचपन में यूसुफ़ को कुएँ में डाल दिया। उन्हें मिस्र में ग़ुलाम बनाकर बेचा गया और बाद में बिना दोष के जेल भेजा गया। इस सबमें वे धैर्यवान और ईमानदार रहे। समय के साथ वे मिस्र के भरोसेमंद मंत्री बने। वर्षों बाद अकाल में उनके भाई बिना पहचाने अनाज माँगने आए। यूसुफ़ उन्हें सज़ा दे सकते थे, पर उन्होंने कहा, 'आज तुम पर कोई दोष नहीं। अल्लाह तुम्हें माफ़ करे।' माफ़ी ने परिवार को फिर से जोड़ दिया।"}
+          }
+        }
+      ]
+    }
+  ]
+}
